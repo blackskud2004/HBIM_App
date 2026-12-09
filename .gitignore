@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+# dữ liệu công trình / di tích — không đưa vào git
+data/
+*.hbmeta
+*.hbmeta-wal
+*.hbmeta-shm
